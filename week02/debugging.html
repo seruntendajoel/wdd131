@@ -1,13 +1,52 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <script src="scripts/debugging.js" defer></script>
 </head>
 <body>
-    <h1>JavaScript Debugging using DevTools</h1>
-<p>Area of circle with radius <span id="radius"></span>: <span id="area"></span></p>
+
+
+<li>
+
+<label for="password">I would like my password to be:</label>
+
+<p>(at least 6 characters, no spaces)</p>
+
+<input type="password" id="password" name="password"
+
+required title="(at least 6 characters, no spaces)" pattern="\S{6,}">
+
+</li>
+
+<br>
+
+
+<label for="about">Article Title</label>
+
+<input type="text" name="about" id="about" readonly
+
+↵value="http://www.thehtml5herald.com/register.html">
+    
+<br>
+
+<label for="favcolor">Favorite Color</label>
+
+<input type="color" list="colors" id="favcolor" name="favcolor"> 
+<datalist id="colors">
+
+
+<option value="#0000FF" label="blue">
+
+
+<option value="#008000" label="green">
+
+
+<option value="#ff0000" label="red">
+
+
+<option value="#663399" label="RebeccaPurple"> </datalist>
 </body>
 </html>

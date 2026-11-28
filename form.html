@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Joel Jjuuko">
+    <meta name="description" content="">
+    <title>An HTML Form</title>
+    <link rel="stylesheet" href="styles/form.css">
+    <script src="scripts/form.js" defer>
+    
+    let numForm = Number(localStorage.getItem("numForm")) || 0;
+
+    numForm++;
+
+    localStorage.setItem("numForm", numForm);
+
+    document.querySelector("#formCount").textContent = numForm;
+</script>
+</head>
+
+<body>
+    <h1>Product Review</h1>
+    <p>You have completed <span id="formCount"></span> forms.</p>
+
+    <form action="form.html" class="container">
+        <label for="product-name">Product Name</label>
+        <br>
+        <select name="name" id="product-name" required>
+            <option value="product-name" disabled selected>Select a product</option>
+            <option value="product-name">Subaru</option>
+            <option value="product-name">Marcedes</option>
+            <option value="product-name">Toyota</option>
+        </select>
+
+        <p></p>
+        <div class="rating">
+        <p>Overall Rating</p>
+        
+        <div class="stars">
+        <input type="radio" name="rating" id="star-4" value="4" required>
+        <label for="star-4">★</label>
+
+        <input type="radio" name="rating" id="star-3"  value="3" required>
+        <label for="star-3">★</label>
+
+        <input type="radio" name="rating" id="stars-2" value="2" required>
+        <label for="star-2">★</label>
+
+        <input type="radio" name="rating" id="stars-1" value="1" required>
+        <label for="star-1">★</label>
+        </div>
+        </div>
+        
+        <p></p>
+
+        <label for="date">Date of Installation</label>
+        <br>
+        <input type="date" name="date" id="date" required>
+
+        <p></p>
+
+        <label for="features">Useful Features</label>
+        <br>
+        <input type="checkbox" name="features" id="features" value="features"> Durability
+        <br>
+        <input type="checkbox" name="features" id="features" value="features"> Perfomance
+        <br>
+         <input type="checkbox" name="features" id="features" value="features"> Design
+
+         <p></p>
+
+         <label for="written-review">Written Review (optional)</label>
+         <br>
+         <textarea name="review" id="review"></textarea>
+
+         <p></p>
+
+         <label for="user-name">User Name (optional)</label>
+            <br>
+         <input type="text" name="user-name" id="user-name">
+
+         <p></p>
+
+         <input type="submit" value="Post Review"> 
+         
+    </form>
+<br>
+     <footer>
+        <p>
+                &copy; 2026 Joel Jjuuko<br>
+                Last Modified: <span id="lastModified"></span>
+        </p>
+    </footer>
+</body>
+</html>
