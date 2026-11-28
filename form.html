@@ -10,13 +10,12 @@
     <script src="scripts/form.js" defer>
     
     let numForm = Number(localStorage.getItem("numForm")) || 0;
-
     numForm++;
 
     localStorage.setItem("numForm", numForm);
-
     document.querySelector("#formCount").textContent = numForm;
 </script>
+
 </head>
 
 <body>
@@ -30,7 +29,7 @@
         <label for="product-name">Product Name</label>
         <br>
         <select name="name" id="product-name" required>
-            <option value="product-name" disabled selected>Select a product</option>
+            <option value="product-name" disabled selected aria-placeholder="select">Select a product</option>
             <option value="product-name">Subaru</option>
             <option value="product-name">Marcedes</option>
             <option value="product-name">Toyota</option>
@@ -51,11 +50,13 @@
         <input type="radio" name="rating" id="star-3"  value="3" required>
         <label for="star-3">★</label>
 
-        <label for="star-2">★</label>
+        <label for="star-2">★
         <input type="radio" name="rating" id="stars-2" value="2" required>
+        </label>
 
-        <label for="star-1">★</label>
+        <label for="star-1">★
         <input type="radio" name="rating" id="stars-1" value="1" required>
+        </label>
         </div>
         </div>
         
@@ -69,20 +70,21 @@
 
         <label for="features">Useful Features</label>
         <br>
-        <input type="checkbox" name="features" id="features" value="features"> Durability
+        <input type="checkbox" name="features" id="durability" value="1"> Durability
         <br>
-        <input type="checkbox" name="features" id="features" value="features"> Perfomance
+        <input type="checkbox" name="features" id="performance" value="2"> Perfomance
         <br>
-         <input type="checkbox" name="features" id="features" value="features"> Design
+         <input type="checkbox" name="features" id="design" value="3"> Design
          <br>
-        <input type="checkbox" name="features" id="features" value="features"> Flexibility
+        <input type="checkbox" name="features" id="flexibility" value="4"> Flexibility
 
          <p></p>
 
          <p>Written Review (optional)</p>
          <br>
-         <label for="textarea"></label>
+         <label for="textarea">
          <textarea name="review" id="review"></textarea>
+         </label>
 
          <p></p>
 
