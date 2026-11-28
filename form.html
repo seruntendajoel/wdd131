@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="author" content="Joel Jjuuko">
-    <meta name="description" content="">
+    <meta name="description" content="Designing and creating HTML forms with JavaScript, HTML, and CSS!">
     <title>An HTML Form</title>
     <link rel="stylesheet" href="styles/form.css">
     <script src="scripts/form.js" defer>
@@ -20,10 +20,13 @@
 </head>
 
 <body>
+    <header>
+    
     <h1>Product Review</h1>
     <p>You have completed <span id="formCount"></span> forms.</p>
+    </header>
 
-    <form action="form.html" class="container">
+    <form action="review.html" method="get" class="container">
         <label for="product-name">Product Name</label>
         <br>
         <select name="name" id="product-name" required>
@@ -38,17 +41,21 @@
         <p>Overall Rating</p>
         
         <div class="stars">
+
+        <input type="radio" name="rating" id="star-5" value="5" required>
+        <label for="star-5">★</label>
+
         <input type="radio" name="rating" id="star-4" value="4" required>
         <label for="star-4">★</label>
 
         <input type="radio" name="rating" id="star-3"  value="3" required>
         <label for="star-3">★</label>
 
-        <input type="radio" name="rating" id="stars-2" value="2" required>
         <label for="star-2">★</label>
+        <input type="radio" name="rating" id="stars-2" value="2" required>
 
-        <input type="radio" name="rating" id="stars-1" value="1" required>
         <label for="star-1">★</label>
+        <input type="radio" name="rating" id="stars-1" value="1" required>
         </div>
         </div>
         
@@ -67,11 +74,14 @@
         <input type="checkbox" name="features" id="features" value="features"> Perfomance
         <br>
          <input type="checkbox" name="features" id="features" value="features"> Design
+         <br>
+        <input type="checkbox" name="features" id="features" value="features"> Flexibility
 
          <p></p>
 
-         <label for="written-review">Written Review (optional)</label>
+         <p>Written Review (optional)</p>
          <br>
+         <label for="textarea"></label>
          <textarea name="review" id="review"></textarea>
 
          <p></p>
